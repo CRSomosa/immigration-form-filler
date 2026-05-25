@@ -1,0 +1,187 @@
+{
+  "matters": [
+    {
+      "id": "mat-001",
+      "display_number": "2026-IMM-001",
+      "description": "I-130 Petition - García/Castro (spouse)",
+      "practice_area": "Immigration - Family",
+      "open_date": "2026-02-15",
+      "status": "Open",
+      "primary_client_id": "ct-001",
+      "related_contact_ids": [
+        "ct-002"
+      ],
+      "custom_fields": {
+        "form_being_filed": "I-130",
+        "uscis_receipt_number": "",
+        "marriage_date": "2024-06-22",
+        "marriage_place": "Bogotá, Colombia",
+        "relationship_type": "Spouse"
+      }
+    },
+    {
+      "id": "mat-002",
+      "display_number": "2026-IMM-002",
+      "description": "I-130 Petition - Nguyen/Pham (parent)",
+      "practice_area": "Immigration - Family",
+      "open_date": "2026-03-10",
+      "status": "Open",
+      "primary_client_id": "ct-003",
+      "related_contact_ids": [
+        "ct-004"
+      ],
+      "custom_fields": {
+        "form_being_filed": "I-130",
+        "uscis_receipt_number": "",
+        "relationship_type": "Parent"
+      }
+    },
+    {
+      "id": "mat-003",
+      "display_number": "2026-IMM-003",
+      "description": "G-28 only - Singh (continuing rep on EAD renewal)",
+      "practice_area": "Immigration - Work",
+      "open_date": "2026-04-01",
+      "status": "Open",
+      "primary_client_id": "ct-005",
+      "related_contact_ids": [],
+      "custom_fields": {
+        "form_being_filed": "I-765",
+        "uscis_receipt_number": "EAC2210012345"
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "id": "ct-001",
+      "type": "Person",
+      "first_name": "María",
+      "middle_name": "Isabel",
+      "last_name": "García López",
+      "date_of_birth": "1988-04-12",
+      "nationality": "United States",
+      "ssn": "123-45-6789",
+      "email": "maria.garcia@example.com",
+      "phone": "+1-305-555-0142",
+      "address": {
+        "street": "8421 NW 33rd Street, Apt 5B",
+        "apt": "5B",
+        "city": "Doral",
+        "state": "FL",
+        "zip": "33122",
+        "country": "United States"
+      },
+      "custom_fields": {
+        "citizenship_status": "Citizen",
+        "place_of_birth_city": "Miami",
+        "place_of_birth_country": "United States"
+      }
+    },
+    {
+      "id": "ct-002",
+      "type": "Person",
+      "first_name": "Carlos",
+      "middle_name": "Andrés",
+      "last_name": "Castro Ramírez",
+      "date_of_birth": "1986-11-03",
+      "nationality": "Colombia",
+      "a_number": "123456789",
+      "passport_number": "AS123456",
+      "passport_expiry": "2030-07-15",
+      "email": "carlos.castro@example.com",
+      "phone": "+57-310-555-7821",
+      "address": {
+        "street": "Calle 93B # 17-25, Apto 503",
+        "city": "Bogotá",
+        "state": "Cundinamarca",
+        "zip": "110221",
+        "country": "Colombia"
+      },
+      "custom_fields": {
+        "place_of_birth_city": "Medellín",
+        "place_of_birth_country": "Colombia",
+        "in_us": false,
+        "consulate_city": "Bogotá",
+        "consulate_country": "Colombia",
+        "gender": "Male",
+        "marital_status": "Married"
+      }
+    },
+    {
+      "id": "ct-003",
+      "type": "Person",
+      "first_name": "Linh",
+      "middle_name": "",
+      "last_name": "Nguyen",
+      "date_of_birth": "1992-08-30",
+      "nationality": "United States",
+      "ssn": "987-65-4321",
+      "email": "linh.nguyen@example.com",
+      "phone": "+1-714-555-0199",
+      "address": {
+        "street": "1402 Bolsa Avenue",
+        "city": "Westminster",
+        "state": "CA",
+        "zip": "92683",
+        "country": "United States"
+      },
+      "custom_fields": {
+        "citizenship_status": "Citizen",
+        "place_of_birth_city": "Ho Chi Minh City",
+        "place_of_birth_country": "Vietnam"
+      }
+    },
+    {
+      "id": "ct-004",
+      "type": "Person",
+      "first_name": "Hoa",
+      "middle_name": "Thi",
+      "last_name": "Pham",
+      "date_of_birth": "1961-03-15",
+      "nationality": "Vietnam",
+      "passport_number": "B7654321",
+      "passport_expiry": "2028-11-30",
+      "email": "",
+      "phone": "+84-28-3822-1234",
+      "address": {
+        "street": "12 Nguyễn Huệ Boulevard",
+        "city": "Ho Chi Minh City",
+        "state": "",
+        "zip": "70000",
+        "country": "Vietnam"
+      },
+      "custom_fields": {
+        "place_of_birth_city": "Ho Chi Minh City",
+        "place_of_birth_country": "Vietnam",
+        "in_us": false,
+        "consulate_city": "Ho Chi Minh City",
+        "consulate_country": "Vietnam",
+        "gender": "Female",
+        "marital_status": "Widowed"
+      }
+    },
+    {
+      "id": "ct-005",
+      "type": "Person",
+      "first_name": "Arjun",
+      "middle_name": "",
+      "last_name": "Singh",
+      "date_of_birth": "1995-12-01",
+      "nationality": "India",
+      "a_number": "987654321",
+      "email": "arjun.singh@example.com",
+      "phone": "+1-408-555-0123",
+      "address": {
+        "street": "1240 Castro Street",
+        "city": "Mountain View",
+        "state": "CA",
+        "zip": "94040",
+        "country": "United States"
+      },
+      "custom_fields": {
+        "current_status": "F-1 OPT",
+        "in_us": true
+      }
+    }
+  ]
+}

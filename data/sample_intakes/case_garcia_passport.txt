@@ -1,0 +1,12 @@
+REPÚBLICA DE COLOMBIA
+PASAPORTE / PASSPORT
+Type: P  Country code: COL  Passport No: AS123456
+Surname / Apellidos: CASTRO RAMIREZ
+Given names / Nombres: CARLOS ANDRES
+Nationality / Nacionalidad: COLOMBIANA / COLOMBIAN
+Date of birth / Fecha de nacimiento: 03 NOV 1986
+Place of birth / Lugar de nacimiento: MEDELLIN ANT
+Sex / Sexo: M
+Date of issue / Fecha de expedición: 15 JUL 2020
+Date of expiry / Fecha de vencimiento: 15 JUL 2030
+Authority / Autoridad: MINISTERIO DE RELACIONES EXTERIORES
